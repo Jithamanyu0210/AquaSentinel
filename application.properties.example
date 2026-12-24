@@ -1,0 +1,15 @@
+# Backend MySQL credentials (set these in your shell or environment)
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=aquasentinel
+DB_USERNAME=your_mysql_username
+DB_PASSWORD=your_mysql_password
+FRONTEND_URL=http://localhost:5173
+
+# JWT & Seeded Staff Passwords
+JWT_SECRET=aquasentinel-dev-secret-key-at-least-32-chars
+SEED_COORDINATOR_PASSWORD=your_coord_password
+
+# Frontend API base URL (copy to frontend/.env)
+VITE_API_URL=http://localhost:8080
+VITE_GOOGLE_MAPS_API_KEY=
